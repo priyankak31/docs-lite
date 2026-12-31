@@ -1,7 +1,8 @@
 # Submission
 
-- **Live URL:** TODO
+- **Live URL:** https://docs-lite-n5hf.onrender.com (free Render plan: the first visit after idle can take about 50 seconds)
 - **Repository:** https://github.com/priyankak31/docs-lite
+- **Walkthrough video:** https://www.loom.com/share/3ff9fad8a8f947bca899946d3cc055fb (silent, with on-screen notes instead of voice; also in `video-url.txt`)
 
 ## Test accounts
 
@@ -25,6 +26,7 @@ Pick one from the "Switch user" dropdown. There are no passwords.
 | `client/` | React front end |
 | `test/` | Jest and supertest API tests |
 | `render.yaml` | Render deployment settings |
+| `video-url.txt` | Walkthrough video link |
 
 ## Quick review path
 
