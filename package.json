@@ -1,0 +1,42 @@
+{
+  "name": "docs-lite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client \"node --watch --env-file-if-exists=.env server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --experimental-vm-modules --disable-warning=ExperimentalWarning node_modules/jest/bin/jest.js"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "transform": {},
+    "testMatch": [
+      "<rootDir>/test/*.test.js"
+    ]
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "marked": "^18.4.5",
+    "mongoose": "^9.14.2",
+    "multer": "^2.5.0",
+    "sanitize-html": "^2.19.0"
+  },
+  "devDependencies": {
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/react": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "jest": "^30.5.2",
+    "mongodb-memory-server-core": "^12.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "supertest": "^7.3.2",
+    "vite": "^8.4.6"
+  }
+}
